@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="css/main.css" />
+        <title>Home</title>
+    </head>
+    <body>
+        <div class="screen" id="screen">
+            <!-- LEFT: CHAT / QUEST LOG -->
+            <div class="panel left">
+                <div class="panel-header">RECEIVER</div>
+                <div class="panel-content chat-log" id="chatLog">
+                    <!-- chat lines injected by JS -->
+                </div>
+            </div>
+
+            <!-- CENTER: MEMORY / MINIGAME -->
+            <div class="panel center" id="centerPanel">
+                <div class="panel-header panel-header-controls">
+                    <span>MEMORY</span>
+                    <div class="panel-buttons">
+                        <button id="toggleCenterBtn" class="header-btn">_</button>
+                    </div>
+                </div>
+
+                <div class="panel-content memory-pane" id="memoryPane">
+                    <div class="memory-card">
+                        <div class="memory-label">ACTIVE MODULE</div>
+                        <h2>Fragment Recovery 01</h2>
+                        <p>Decrypt the first memory trace to reveal part of the letter.</p>
+
+                        <div class="mini-game">
+                            <p class="mini-game-label">ENTER ACCESS CODE</p>
+                            <input type="text" class="code-input" placeholder="...." />
+                            <button class="action-btn">SUBMIT</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="panel right letter-panel">
+                <div class="panel-header panel-header-controls">
+                    <span>LETTER</span>
+                    <div class="panel-buttons">
+                        <button id="focusLetterBtn" class="header-btn">[]</button>
+                    </div>
+                </div>
+
+                <div class="panel-content letter-content">
+                    <div class="letter-status" id="letterStatus">RECONSTRUCTION: 0%</div>
+                    <div class="letter-sections" id="letterSections"></div>
+                </div>
+            </div>
+        </div>
+
+        <script src="js/main.js"></script>
+    </body>
+</html>
