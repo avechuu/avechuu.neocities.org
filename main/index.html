@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>avechuu</title>
+        <link rel="stylesheet" href="css/index.css" />
+    </head>
+
+    <body>
+        <div class="zoom">
+            <div class="window">
+                <!-- title bar -->
+                <div class="titlebar">
+                    <span>avechuu.neocities.org</span>
+                    <div class="buttons">
+                        <div class="btn">_</div>
+                        <div class="btn">□</div>
+                        <div class="btn">×</div>
+                    </div>
+                </div>
+
+                <!-- tabs -->
+                <div class="tabs">
+                    <button class="tab active" onclick="openTab('home')">Home</button>
+                    <button class="tab" onclick="openTab('links')">Links</button>
+                </div>
+
+                <div class="content">
+                    <div id="home" class="tabcontent active">
+                        <div class="profile">
+                            <img src="images/tempavatar.jpg" class="icon" />
+
+                            <div class="info">
+                                <div class="name-row">
+                                    <h1>Avery</h1>
+                                    <span class="alt-name">(also ave, vel, lux)</span>
+                                </div>
+                                <p class="tag">he/him | 17 years old | taken</p>
+                                <span class="alt-name">02/12</span>
+                            </div>
+                        </div>
+
+                        <div class="box">
+                            <div class="quote">
+                                "Everyone is entitled to their own sorrow, for the heart has no metrics or forms of
+                                measure. And all of it... irreplaceable."
+                            </div>
+                        </div>
+
+                        <!-- <div class="gallery">
+                            <img id="mainImage" src="https://via.placeholder.com/300" class="main-img" />
+
+                            <div class="thumbs">
+                                <img src="https://via.placeholder.com/300" onclick="changeImg(this)" />
+                                <img src="https://via.placeholder.com/300/888" onclick="changeImg(this)" />
+                                <img src="https://via.placeholder.com/300/555" onclick="changeImg(this)" />
+                            </div>
+                        </div> -->
+
+                        <div class="box">
+                            <p>
+                                <strong>likes:</strong> ryn, potatoes, purple, my chemical romance, robots, portal 2,
+                                va11-hall-a, SIGNALIS, existentialism, space sci-fi, music, cars, racing, have I
+                                mentioned I really like ryn?
+                            </p>
+                            <p>
+                                <strong>dislikes:</strong> choosing, indonesia, the government, visual novels, 2D RPG
+                                Maker-esque games, malaysia, any kind of bugs/spiders/worms, indonesia
+                            </p>
+                        </div>
+                    </div>
+
+                    <div id="links" class="tabcontent">
+                        <div class="links-page">
+                            <div class="links-header">
+                                <span class="link-title">Accounts</span>
+                            </div>
+
+                            <div class="links-grid">
+                                <a class="link-card" href="https://steamcommunity.com/id/avechuu/" target="_blank">
+                                    <div class="link-info">
+                                        <span class="link-title">Steam</span>
+                                        <span class="link-desc">games I play and whatnot</span>
+                                    </div>
+                                </a>
+
+                                <a
+                                    class="link-card"
+                                    href="https://open.spotify.com/user/31qpsc2mjza2epimkp3m27deli24"
+                                    target="_blank">
+                                    <div class="link-info">
+                                        <span class="link-title">Spotify</span>
+                                        <span class="link-desc">what i listen to</span>
+                                    </div>
+                                </a>
+
+                                <a
+                                    class="link-card"
+                                    href="https://www.imdb.com/user/ur189439714/?ref_=ext_shr_lnk"
+                                    target="_blank">
+                                    <div class="link-info">
+                                        <span class="link-title">IMDB</span>
+                                        <span class="link-desc">movies and shows + ratings</span>
+                                    </div>
+                                </a>
+
+                                <div class="link-card static" onclick="copyDiscord()">
+                                    <div class="link-info">
+                                        <span class="link-title">Discord</span>
+                                        <span class="link-desc">click to copy!</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script>
+            function openTab(tabName) {
+                let contents = document.querySelectorAll(".tabcontent");
+                let tabs = document.querySelectorAll(".tab");
+
+                contents.forEach((c) => c.classList.remove("active"));
+                tabs.forEach((t) => t.classList.remove("active"));
+
+                document.getElementById(tabName).classList.add("active");
+                event.target.classList.add("active");
+            }
+
+            function changeImg(img) {
+                document.getElementById("mainImage").src = img.src;
+            }
+
+            function copyDiscord() {
+                navigator.clipboard.writeText("avechuu");
+            }
+        </script>
+    </body>
+</html>
